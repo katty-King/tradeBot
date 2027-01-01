@@ -1,0 +1,10 @@
+{
+  "name": "ICT SMC Intelligent Trader",
+  "short_name": "ICT SMC Trader",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090f1b",
+  "theme_color": "#090f1b",
+  "description": "Multi-market ICT and SMC trading dashboard preview",
+  "icons": []
+}
