@@ -1,0 +1,2 @@
+# tradeBot
+best for scalping 
